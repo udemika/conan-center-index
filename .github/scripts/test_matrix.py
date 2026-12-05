@@ -86,3 +86,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# runner probe: force full recipe matrix (no-op for logic)
